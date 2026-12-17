@@ -74,4 +74,4 @@ U = z(nX+1:end)';       % control trajectory
 % lambda.eqnonlin assumed to correspond to dynamics constraints
 % ordered sequentially in time
 
-L = [-lambda.lower(1); lambda.eqnonlin(:)]';
+L = [lambda.upper(1)-lambda.lower(1); lambda.eqnonlin(:)]';

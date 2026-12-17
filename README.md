@@ -31,7 +31,7 @@ Setup LCM Communication between raspberry pis
 - Configure lcm to attach to certain url e.g. "udpm://239.255.76.67:7667"
 - Add multicast route on eth0 via sudo ip route add 224.0.0.0/4 dev eth0 or sudo ip route replace 224.0.0.0/4 dev eth0 if a route already exists
 - switch off wlan to avoid misrouting of data 
- - For an execution on a centralized PC remove the attachment of lcm to a certain adress and leave it blank as then the loopback adress is used
+- For an execution on a centralized PC remove the attachment of lcm to a certain adress and leave it blank as then the loopback adress is used
 
 # Installation 
 To build the project on Linux, clone this repository and run:

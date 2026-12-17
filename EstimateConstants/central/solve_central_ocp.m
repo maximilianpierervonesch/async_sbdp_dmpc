@@ -82,6 +82,6 @@ u3 = z(nX+2*offset_u +1 : nX+2*offset_u+N);
 %   [dyn1(1); dyn2(1); dyn3(1); dyn1(2); ...]
 %
 
-l1 = [-lambda.lower(1);               lambda.eqnonlin(1:3:end)];
-l2 = [-lambda.lower(offset_x+1);      lambda.eqnonlin(2:3:end)];
-l3 = [-lambda.lower(2*offset_x+1);    lambda.eqnonlin(3:3:end)];
+l1 = [lambda.upper(1)-lambda.lower(1);               lambda.eqnonlin(1:3:end)];
+l2 = [lambda.upper(offset_x+1)-lambda.lower(offset_x+1);      lambda.eqnonlin(2:3:end)];
+l3 = [lambda.upper(2*offset_x+1)-lambda.lower(2*offset_x+1);    lambda.eqnonlin(3:3:end)];
